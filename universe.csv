@@ -1,0 +1,47 @@
+Ticker,Name,Region,Market
+AAPL,Apple Inc.,USA,NASDAQ
+MSFT,Microsoft Corporation,USA,NASDAQ
+GOOGL,Alphabet Inc. (Class A),USA,NASDAQ
+AMZN,"Amazon.com, Inc.",USA,NASDAQ
+META,"Meta Platforms, Inc.",USA,NASDAQ
+NVDA,NVIDIA Corporation,USA,NASDAQ
+JNJ,Johnson & Johnson,USA,NYSE
+PG,Procter & Gamble Company,USA,NYSE
+KO,Coca-Cola Company,USA,NYSE
+PEP,"PepsiCo, Inc.",USA,NASDAQ
+XOM,Exxon Mobil Corporation,USA,NYSE
+JPM,JPMorgan Chase & Co.,USA,NYSE
+BRK-B,Berkshire Hathaway Inc. Class B,USA,NYSE
+PFE,Pfizer Inc.,USA,NYSE
+MRK,"Merck & Co., Inc.",USA,NYSE
+DIS,Walt Disney Company,USA,NYSE
+V,Visa Inc.,USA,NYSE
+MA,Mastercard Incorporated,USA,NYSE
+HD,"Home Depot, Inc.",USA,NYSE
+NFLX,"Netflix, Inc.",USA,NASDAQ
+SAP.DE,SAP SE,Europe,XETRA
+SIE.DE,Siemens AG,Europe,XETRA
+ALV.DE,Allianz SE,Europe,XETRA
+BAS.DE,BASF SE,Europe,XETRA
+BMW.DE,Bayerische Motoren Werke AG,Europe,XETRA
+DTE.DE,Deutsche Telekom AG,Europe,XETRA
+ADS.DE,adidas AG,Europe,XETRA
+BAYN.DE,Bayer AG,Europe,XETRA
+OR.PA,L'Oréal S.A.,Europe,EURONEXT PARIS
+AI.PA,Air Liquide S.A.,Europe,EURONEXT PARIS
+AIR.PA,Airbus SE,Europe,EURONEXT PARIS
+MC.PA,LVMH Moët Hennessy Louis Vuitton,Europe,EURONEXT PARIS
+BN.PA,Danone S.A.,Europe,EURONEXT PARIS
+HSBA.L,HSBC Holdings plc,Europe,LSE
+BP.L,BP p.l.c.,Europe,LSE
+ULVR.L,Unilever PLC,Europe,LSE
+RIO.L,Rio Tinto Group,Europe,LSE
+AZN.L,AstraZeneca PLC,Europe,LSE
+GSK.L,GSK plc,Europe,LSE
+ASML.AS,ASML Holding N.V.,Europe,EURONEXT AMSTERDAM
+AD.AS,Ahold Delhaize N.V.,Europe,EURONEXT AMSTERDAM
+NESN.SW,Nestlé S.A.,Europe,SIX SWISS
+ROG.SW,Roche Holding AG,Europe,SIX SWISS
+NOVN.SW,Novartis AG,Europe,SIX SWISS
+NOKIA.HE,Nokia Oyj,Europe,HELSINKI
+ERIC-B.ST,Ericsson B,Europe,STOCKHOLM
